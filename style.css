@@ -1,0 +1,317 @@
+/* === Asosiy stillar === */
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+.btn__light {
+  width: 150px;
+  padding: 12px;
+  border: 0;
+  font-size: 21px;
+  border-radius: 7px;
+}
+
+.btn__dark {
+  background-color: #212529;
+  color: white;
+  width: 150px;
+  padding: 12px;
+  border: 0;
+  font-size: 21px;
+  border-radius: 7px;
+}
+
+.menu__btn {
+  display: none;
+  color: white;
+  font-size: 21px;
+  cursor: pointer;
+}
+/* === header === */
+
+.header {
+  padding: 10px 125px;
+  background-color: #74c69d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  width: 125px;
+}
+
+.header__menu {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+}
+
+.header__link {
+  color: white;
+  text-decoration: none;
+  font-weight: 400;
+}
+/* === welcome === */
+
+.welcome {
+  background-color: #74c69d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 125px;
+}
+
+.welcome__left {
+  width: 30%;
+}
+
+.welcome__subtitle {
+  margin: 20px 0;
+  color: white;
+  letter-spacing: 7px;
+  text-transform: uppercase;
+}
+
+.welcome__title {
+  color: white;
+  margin: 20px 0;
+  font-size: 32px;
+  line-height: 36px;
+}
+
+.welcome__text {
+  color: rgb(240, 240, 240);
+  margin: 20px 0;
+}
+
+/* === Partners === */
+
+.partners {
+  padding: 50px 125px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.partners__subtitle {
+  color: #74c69d;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+}
+
+.partners__title {
+  font-size: 32px;
+}
+
+.partners__text {
+  width: 300px;
+  text-align: center;
+  line-height: 30px;
+}
+
+.partners__logos {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+/* === community ===*/
+.community {
+  padding: 50px 125px;
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+
+.community__content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.community__img {
+  width: 600px;
+}
+.community__title {
+  font-size: 36px;
+}
+.community__text {
+  color: #21252980;
+}
+
+/* === team ===*/
+.team {
+  padding: 50px 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.team__subtitle {
+  color: #74c69d;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+.team__title {
+  font-size: 32px;
+}
+.team__text {
+  line-height: 30px;
+  text-align: center;
+}
+.team__profiles {
+  display: flex;
+  gap: 50px;
+}
+
+.team__profile {
+  width: 275px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 12px;
+  box-shadow: 2px 2px 5px -1px gray;
+}
+.team__profilesuptitle {
+  color: #212529bf;
+}
+/* === process ===*/
+.process {
+  padding: 50px 125px;
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+.process__content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.process__title {
+  font-size: 36px;
+}
+.process__text {
+  color: #21252980;
+}
+/* === footer === */
+
+.footer {
+  background-color: #74c69d;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 125px;
+}
+
+.footer__icons {
+  color: white;
+  font-size: 27px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer__author {
+  color: white;
+  font-size: 27px;
+}
+
+/* === works === */
+.works {
+  padding: 50px 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.works__subtitle {
+  color: #74c69d;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+.works__title {
+  font-size: 32px;
+  letter-spacing: 3px;
+}
+.works__text {
+  font-size: 21px;
+  text-align: center;
+  line-height: 32px;
+}
+
+.works__images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+/* === Mobil ko'rinishi uchun === */
+
+@media (max-width: 431px) {
+  /* === header == */
+  .header {
+    padding: 10px;
+  }
+  .header__menu {
+    display: none;
+    background-color: #74c69d;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 57px;
+    text-align: center;
+    padding: 12px;
+  }
+  .header__menu.active {
+    display: flex;
+  }
+  .menu__btn {
+    display: block;
+  }
+
+  /* === welcome === */
+  .welcome {
+    padding: 10px;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .welcome__img {
+    width: 100%;
+  }
+  .welcome__left {
+    width: 100%;
+  }
+  /* === partners === */
+  .partners {
+    padding: 25px 10px;
+  }
+  .partners__logos {
+    flex-direction: column;
+    width: 50%;
+    gap: 25px;
+  }
+  /* === works === */
+  .works {
+    padding: 50px 10px;
+  }
+  .works__image {
+    width: 100%;
+  }
+  /* === footer === */
+  .footer {
+    padding: 25px;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+}
